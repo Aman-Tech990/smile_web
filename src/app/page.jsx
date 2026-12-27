@@ -36,18 +36,18 @@ export default function Home() {
 
       <section id="about" className="max-w-5xl mx-auto px-6 py-24">
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Simple Visual Block (replace with an <img /> if you have one) */}
-          <div className="h-80 bg-gradient-to-tr from-[#D6ECFA] to-[#FFE4EC] rounded-2xl flex items-center justify-center text-[#3A5A78] font-medium border border-[#FADADD]">
-            [ Skincare Product Image ]
+          <div className="h-80 bg-gradient-to-tr from-[#D6ECFA] to-[#FFE4EC] rounded-2xl overflow-hidden border border-[#FADADD]">
+            <img
+              src="https://t4.ftcdn.net/jpg/02/94/36/99/360_F_294369904_vBB6EBtlApUF2I0MX7tDm5diGrtbLUE6.jpg"
+              alt="Natural skincare jars and roses"
+              className="w-full h-full object-cover"
+            />
           </div>
 
           <div>
             <h2 className="text-3xl font-bold text-[#2B3A4A] mb-4">About Us</h2>
             <p className="text-[#4E6478] leading-relaxed mb-4">
               At <strong className="text-[#D86C8C]">Smile</strong>, we believe skincare shouldn&apos;t be complicated. We craft gentle, dermatologist-tested products free from harsh chemicals and synthetic fragrances.
-            </p>
-            <p className="text-[#4E6478] leading-relaxed">
-              Every bottle is designed to nourish your skin barrier, whether you&apos;re starting your morning or winding down at night.
             </p>
           </div>
         </div>
@@ -57,9 +57,6 @@ export default function Home() {
         id="contact"
         className="bg-[#2B3A4A] text-[#FFF5F7] text-center px-6 py-10 mt-10"
       >
-        <div className="text-xl font-bold tracking-widest text-[#F7B7C8] mb-2">
-          SMILE
-        </div>
         <p className="text-sm text-[#CBE4F9] mb-4">
           Simple. Clean. Honest Skincare.
         </p>
