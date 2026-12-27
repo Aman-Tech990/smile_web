@@ -61,7 +61,7 @@ export default function Home() {
           Simple. Clean. Honest Skincare.
         </p>
         <p className="text-xs text-[#9BB2C7]">
-          &copy; {new Date().getFullYear()} Smile Skincare. All rights reserved.
+          &copy; 2026 Smile Skincare. All rights reserved.
         </p>
       </footer>
 
